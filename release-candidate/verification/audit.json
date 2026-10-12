@@ -1,0 +1,70 @@
+{
+  "audit_created_utc": "2026-10-12T02:57:29.741271+00:00",
+  "manifest_count": 360,
+  "approximation_count": 720,
+  "exact_count": 360,
+  "exact_status_counts": {
+    "proved_optimal": 313,
+    "not_proved": 47
+  },
+  "failure_count": 0,
+  "warning_count": 0,
+  "failures": [],
+  "warnings": [],
+  "source_files": [
+    {
+      "path": "data\\instances\\manifest.jsonl",
+      "bytes": 519857,
+      "sha256": "603610c76d42916d9ebe265b7c6cfbcfba4388f64c8fc5f244a7d29f24e3e03e",
+      "nonempty_lines": 360
+    },
+    {
+      "path": "data\\raw_results\\approximations_primary_20260911.jsonl",
+      "bytes": 1199015,
+      "sha256": "6994a231578336b5e019a0e0f580c1e62ff86e8cccb20e6ac1d9746616c5918f",
+      "nonempty_lines": 720
+    },
+    {
+      "path": "data\\raw_results\\exact_n120_20260911.jsonl",
+      "bytes": 70012,
+      "sha256": "9efa4801216a625559df31260f409baea99bdd7c70fad6bb68f985fcdbe61c85",
+      "nonempty_lines": 60
+    },
+    {
+      "path": "data\\raw_results\\exact_n150_20260911.jsonl",
+      "bytes": 63147,
+      "sha256": "cf92c0b2723aa9695d8ff93b81372a77959aa2ab64d2ca03dcbe68052bc61151",
+      "nonempty_lines": 53
+    },
+    {
+      "path": "data\\raw_results\\exact_n150_resume_20260911.jsonl",
+      "bytes": 7783,
+      "sha256": "5d9e97ceb077e1a794ed8e5bd0a61704f49ff20ddbbae8f1a81002a9f06979f0",
+      "nonempty_lines": 7
+    },
+    {
+      "path": "data\\raw_results\\exact_n180_20260911.jsonl",
+      "bytes": 69531,
+      "sha256": "05ba888cac8253048238486b01a51bdb81f3657f8ce0c484ea75f589e39aed9d",
+      "nonempty_lines": 60
+    },
+    {
+      "path": "data\\raw_results\\exact_n30_20260911.jsonl",
+      "bytes": 66036,
+      "sha256": "e9e892002e3fc52a13b057c2fa9866e07f0de05b9a43a1f6239ad707beef6d10",
+      "nonempty_lines": 60
+    },
+    {
+      "path": "data\\raw_results\\exact_n60_20260911.jsonl",
+      "bytes": 67685,
+      "sha256": "21f323f03b56dd6f3b72e19815fbef5adc1e1d4b075980ce1bb21a0343ce6a59",
+      "nonempty_lines": 60
+    },
+    {
+      "path": "data\\raw_results\\exact_n90_20260911.jsonl",
+      "bytes": 68758,
+      "sha256": "036ed76a6e680b18db70573f8f6044afceb83afda196ba346c76ad5532c46ab9",
+      "nonempty_lines": 60
+    }
+  ]
+}

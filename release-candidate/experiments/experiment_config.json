@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "confidential": true,
+  "data_root": "data",
+  "nominal_size_parameter": "n",
+  "n_levels": [
+    30,
+    60,
+    90,
+    120,
+    150,
+    180
+  ],
+  "m_over_n_levels": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "r_over_n_levels": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "synthetic_instances_per_n": 40,
+  "orlib_derived_instances_per_n": 20,
+  "replicates_per_configuration": 5,
+  "master_seeds": [
+    20260911,
+    20260912,
+    20260913,
+    20260914,
+    20260915
+  ],
+  "set_density_ranges": {
+    "sparse": [
+      0.03,
+      0.08
+    ],
+    "medium": [
+      0.08,
+      0.18
+    ],
+    "dense": [
+      0.18,
+      0.35
+    ]
+  },
+  "scenario_size_ranges": {
+    "small": [
+      0.03,
+      0.08
+    ],
+    "medium": [
+      0.08,
+      0.2
+    ],
+    "large": [
+      0.2,
+      0.4
+    ]
+  },
+  "scenario_overlap_levels": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "coverage_fraction_levels": [
+    0.5,
+    0.75,
+    0.9
+  ],
+  "penalty_scale_levels": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "cost_models": [
+    "independent",
+    "size_correlated"
+  ],
+  "timing_repetitions": 5,
+  "timing_warmups": 1,
+  "numeric_tolerance": 1e-09,
+  "tie_policy": {
+    "within_event": "smallest_index",
+    "cross_event": "set_event_first",
+    "log_all_ties": true
+  },
+  "milp_time_limits_seconds_by_n": {
+    "30": 300,
+    "60": 300,
+    "90": 600,
+    "120": 900,
+    "150": 1200,
+    "180": 1800
+  }
+}
