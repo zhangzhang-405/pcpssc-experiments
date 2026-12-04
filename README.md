@@ -1,4 +1,4 @@
-# PC-PSSC experiments: private backup and release candidate
+# PC-PSSC experiments: backup and release candidate
 
 This repository remains **private**. No automatic publication or visibility change is configured.
 
