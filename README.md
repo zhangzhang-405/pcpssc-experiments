@@ -1,17 +1,20 @@
-# PC-PSSC experiments: backup and release candidate
+# PC-PSSC numerical experiments
 
+This repository provides the code, instances, and saved results for the numerical comparison of the baseline primal-dual algorithm (**PD**) and its variant with dual-variable resets (**PD-Reset**).
 
+## Reproduce the tables and figures
 
-## Prepared release candidate
+Download the [experiment package (ZIP)](release-candidate/pcpssc-release-candidate-20261012-v3.zip), check its [SHA-256 checksum](release-candidate/ARCHIVE_SHA256.txt), and extract it. The package includes 360 instances (240 synthetic and 120 derived from OR-Library benchmarks), saved algorithm and MILP results, and reference tables and figures.
 
-Download [the candidate ZIP](release-candidate/pcpssc-release-candidate-20261012-v3.zip), verify [its SHA256](release-candidate/ARCHIVE_SHA256.txt), and extract it into an empty directory. The ZIP is self-contained with data, code, figures and documentation. [Browse the code and documentation](release-candidate/README.md) here; the data are bundled inside the ZIP.
+With Python 3.12.14, open a terminal in the extracted directory containing `reproduce.py`. In a fresh Python environment, run:
 
-The package includes 360 frozen instances, unchanged raw results, final tables, a portable reproduction entry point, pinned dependencies, updated PD/PD-Reset figure labels and provenance/checksum records. See [validation](release-candidate/VALIDATION.md).
+```sh
+python -m pip install -r requirements-reproduction.txt
+python reproduce.py --output regenerated/run1
+```
 
-Publication remains subject to [the publication checklist](release-candidate/PUBLICATION_CHECKLIST.md), including code/data licensing, benchmark-derived-data rights, final paper citation and the author's approval. No license has been chosen yet.
+The script audits the saved results and uses them to regenerate the tables and figures. Use a new output directory for each run. The output includes per-instance results in `final_instances.csv`, grouped results in `final_summary.csv`, quality and runtime statistics in `analysis_*.csv`, and the three figures in `figures/`.
 
-## Immutable private backup
+The saved results cover 313 instances for which optimality was proved and 47 for which the solver reached its time limit without proving optimality. The strict ALG/OPT statistics use the 313 proved-optimal instances. The paired comparison of PD and PD-Reset uses all 360 instances. The identifiers `cui` and `reset` in the saved records correspond to PD and PD-Reset, respectively.
 
-[Original complete backup](archives/pcpssc-private-20261012.zip) and [checksum](archives/SHA256SUMS.txt) are preserved unchanged. This includes historical metadata and original benchmark inputs and is not the publication package.
-
-**Do not simply make this entire repository public.** The old backup exists in Git history. The recommended future publication is a separate clean repository containing only the approved release candidate, while this complete backup stays private. No history rewrite or deletion has been performed.
+See the [experiment documentation](release-candidate/README.md) for the file layout and instructions for new timing runs, the [validation report](release-candidate/VALIDATION.md) for the checks performed when packaging the experiments, and [benchmark provenance](release-candidate/THIRD_PARTY_DATA.md) for the OR-Library sources and the status of redistribution permissions.
