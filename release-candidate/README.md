@@ -1,7 +1,8 @@
 # PC-PSSC: reproducible numerical experiments
 
-Release candidate; the repository remains private. Public release requires the
-author's explicit approval and the checks in `PUBLICATION_CHECKLIST.md`.
+This directory contains the source code and documentation for the experiment
+package linked from the [repository homepage](../README.md). The download
+includes the instance data and saved results.
 
 This package compares **PD** (the baseline primal-dual algorithm) with
 **PD-Reset**. Historical code identifiers and result columns remain `cui` and
@@ -77,6 +78,5 @@ review. Seeds, configurations and source benchmark checksums are retained in the
 instance metadata. Instance generation is implemented in `design.py`,
 `generator.py`, `orlib.py` and `build_instances.py`.
 
-Paper citation and licensing will be finalized before public release. No open
-source or data license has yet been selected, and this private candidate grants
-no additional redistribution rights. See `PUBLICATION_CHECKLIST.md`.
+Code and data licensing remain pending. See [benchmark provenance](THIRD_PARTY_DATA.md)
+for the status of permissions to redistribute the OR-Library-derived instances.
